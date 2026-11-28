@@ -1,0 +1,20 @@
+{
+  "title": "Graphs with exactly half of their spanning subgraphs connected: necessary conditions and small cases (preliminary)",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Kao, Ming-Chih",
+      "orcid": "0000-0001-7274-9430"
+    }
+  ],
+  "description": "Preliminary partial results on MathOverflow question 516850: are there infinitely many n for which some simple graph on n vertices has exactly half of its spanning subgraphs connected (all-terminal reliability 1/2 at p = 1/2)? Theorem 1: such a half graph is K_2 or 2-connected. Theorem 2: sum over vertices of 2^(-deg v) is at most 5/4; hence the average degree is at least log2 n - log2(5/4), a half graph of maximum degree D has at most (5/4)2^D vertices, a k-degenerate one fewer than (5/4)4^k, a planar one at most 79, and every proper minor-closed class contains only finitely many half graphs. Proposition 5: iterating a fixed edge substitution gives only finitely many half graphs (transfer matrix of spectral radius below 1). Computations: the counts 1,1,0,0,0,1,1,2,12 for n = 2..10 are confirmed with two independent exact counters, and 18 half graphs on 11 vertices with a degree-2 vertex are listed. The question itself remains open. Referees: Fable 5.2 (correct with minor fixes) and Gemini 4 Neon (fixable, minor); all fixes applied. Text and code written by Claude Code agents directed by the author, who is responsible for the work.",
+  "license": "Apache-2.0",
+  "keywords": [
+    "network reliability",
+    "connected spanning subgraphs",
+    "all-terminal reliability",
+    "Tutte polynomial",
+    "graph enumeration"
+  ]
+}
