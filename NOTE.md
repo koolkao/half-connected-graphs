@@ -117,8 +117,9 @@ Consequently every half graph satisfies
   (a) μ - λ <= ln 2;
   (b) if the minimum degree is δ >= 3, then μ <= ln 2 / (1 - δ 2^{-δ}); for δ = 3, 4, 5 this is
       (8/5) ln 2 < 1.1091, (4/3) ln 2 < 0.9242, (32/27) ln 2 < 0.8216, and it tends to ln 2 as δ -> ∞;
-  (c) if n >= 4, then λ <= (3/8) μ and hence μ <= (8/5) ln 2 < 1.1091. As μ = 1 for K_2 and μ = 3/4 for K_3, every
-      half graph has μ < 1.1091.
+  (c) if G is a half graph with n >= 4, then λ <= (3/8) μ and hence μ <= (8/5) ln 2 < 1.1091. As μ = 1 for K_2 and
+      μ = 3/4 for K_3, every half graph has μ < 1.1091. (Unlike (a) and (b), part (c) uses Theorem 1 and Lemma 7, so it
+      is a statement about half graphs, R(G) = 1/2 exactly, not about all graphs with R(G) >= 1/2.)
 
 *Proof.* Let Ω = E, and let the random set A ⊆ E of deleted edges contain each edge independently with probability
 1/2. For v ∈ V let E(v) be the set of edges at v and B_v the event E(v) ⊆ A (v is isolated in G_{1/2}); P(B_v) = 2^{-d_v}. For u ≠ v the sets E(u), E(v)
